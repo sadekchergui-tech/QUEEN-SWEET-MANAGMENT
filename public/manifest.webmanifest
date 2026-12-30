@@ -1,0 +1,17 @@
+{
+  "name": "ملكة الحلويات – Reine des Gâteaux",
+  "short_name": "Reine des Gâteaux",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff7ed",
+  "theme_color": "#7c2d12",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
